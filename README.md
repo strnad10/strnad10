@@ -1,6 +1,6 @@
 # Who am I?
 
-NONE OF YOU BUSINESS!
+NONE OF YOUR BUSINESS!
 > Mysterious Challenger reference. JK!
 
 👋 Hi, I’m Martin Strnad (also @strnad10). I live in the Czech Republic. I'm an overgrown child interested in productivity, time management and life improvements. Microsoft 365 is my thing. I'm also a football player and fan. If you want to get in touch, contact me on [Twitter](https://twitter.com/strnad10) or [LinkedIn](https://www.linkedin.com/in/strnad10/).
